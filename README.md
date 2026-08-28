@@ -7,7 +7,7 @@
 <p align="center">
   <a href="https://scriptkittyos.com"><img src="https://img.shields.io/badge/Web-scriptkittyos.com-6D4AFF?style=for-the-badge&logoColor=white" alt="Website" /></a>
   <a href="https://x.com/ScriptKittyOS"><img src="https://img.shields.io/badge/X-@ScriptKittyOS-111111?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
-  <a href="mailto:dev@scriptkittyos.com"><img src="https://img.shields.io/badge/Contact-dev@scriptkittyos.com-181717?style=for-the-badge&logo=maildotru&logoColor=white" alt="Contact" /></a>
+  <a href="mailto:ayla@scriptkittyos.com"><img src="https://img.shields.io/badge/Contact-dev@scriptkittyos.com-181717?style=for-the-badge&logo=maildotru&logoColor=white" alt="Contact" /></a>
 </p>
 
 ---
