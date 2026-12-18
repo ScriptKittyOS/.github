@@ -7,7 +7,7 @@
 <p align="center">
   <a href="https://scriptkittyos.com"><img src="https://img.shields.io/badge/Web-scriptkittyos.com-6D4AFF?style=for-the-badge&logoColor=white" alt="Website" /></a>
   <a href="https://x.com/ScriptKittyOS"><img src="https://img.shields.io/badge/X-@ScriptKittyOS-111111?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
-  <a href="mailto:ayla@scriptkittyos.com"><img src="https://img.shields.io/badge/Contact-dev@scriptkittyos.com-181717?style=for-the-badge&logo=maildotru&logoColor=white" alt="Contact" /></a>
+  <a href="mailto:ayla@scriptkittyos.com"><img src="https://img.shields.io/badge/Contact-ayla@scriptkittyos.com-181717?style=for-the-badge&logo=maildotru&logoColor=white" alt="Contact" /></a>
 </p>
 
 ---
@@ -23,6 +23,17 @@ We build it in Elixir on the BEAM. Almost everything running agents today was de
 ---
 
 ## What lives here
+
+**Requisition**: an authority of record for what AI agents and other automated actors are allowed to do. An approval is bound to one exact action, checked again when the action runs, and kept as a signed record that anyone can verify offline.
+
+- **[Requisition-Offline-Verifier](https://github.com/ScriptKittyOS/Requisition-Offline-Verifier)**: offline verifiers for Requisition's signed records (Ed25519, ML-DSA-87, ECDSA P-384). Python with nothing to install, and an Elixir package on Hex. Apache-2.0.
+- **[requisition-aws](https://github.com/ScriptKittyOS/requisition-aws)**: AWS demo adapters for Requisition's evaluation environment: a Strands Agents hook, an AgentCore Gateway interceptor and an MCP target. Apache-2.0.
+- **[requisition-ts](https://github.com/ScriptKittyOS/requisition-ts)**: TypeScript SDK and MCP proxy for Requisition's evaluation API. Apache-2.0.
+- **[Requisition-Benchmark](https://github.com/ScriptKittyOS/Requisition-Benchmark)**: public measurements of Requisition.
+
+**[beam_mcp](https://github.com/ScriptKittyOS/beam_mcp)** and **[beam_mcp_signer](https://github.com/ScriptKittyOS/beam_mcp_signer)**: an MCP server core for the BEAM, with signers and a verifier for its canonical bytes.
+
+**[Trinity](https://github.com/ScriptKittyOS/Trinity)**: a personal AI agent for your own machine.
 
 **[HolyTrinity-Benchmark](https://github.com/ScriptKittyOS/HolyTrinity-Benchmark)** — adversarial security benchmark for agent authorization
 
@@ -58,12 +69,16 @@ AI security, engineering and architecture, strategy, and invention work. If you 
 
 ## Release keys
 
-Releases from 0.3.0 on are signed with these keys (published 2026-11-30):
+Releases from 0.4.0 on are signed with these keys (updated 2026-12-06). The same values are published at <https://scriptkittyos.com/.well-known/release-keys.txt>; when the places disagree, trust none.
 
-- OpenPGP Ed25519 (signs the release tags), primary key fingerprint:
-  `D768 0C0A 9809 7814 BEA0  D390 41CF 37DD AE6B 3873`
-- ML-DSA-87 (signs RELEASE-SHA256SUMS), SHA-256 of the raw public key:
-  `f9f126a107bf1be822f4c5be069ddbd5778b421e25ba4c7619293348c153ec3e`
+- ML-DSA-87 (signs RELEASE-SHA256SUMS, RELEASE-SHA384SUMS and the tag statement; checked first), SHA-256 of the raw public key:
+  `e3a5a8901d97f2b6e7f4d8c9d3e56ea2ce254c6bd6415a556b9bfdabd77f98f2`
+- OpenPGP ECDSA P-384 (sign the release tags; the classical second line), primary key fingerprints:
+  `C771A5665D5CF034B41C088F30B6E419A791420A`
+  `EB19574E7D29DA1CFF689BF0E134CB4A761F7132`
+- Retired (they signed the transition to the keys above, and release 0.3.0): ML-DSA-87
+  `f9f126a107bf1be822f4c5be069ddbd5778b421e25ba4c7619293348c153ec3e`; OpenPGP Ed25519
+  `D7680C0A98097814BEA0D39041CF37DDAE6B3873`
 
 Compare them with RELEASE-SIGNERS and RELEASE-KEYS.json at the release tag.
 

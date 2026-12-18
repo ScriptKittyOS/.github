@@ -7,7 +7,7 @@
 <p align="center">
   <a href="https://scriptkittyos.com"><img src="https://img.shields.io/badge/Web-scriptkittyos.com-6D4AFF?style=for-the-badge&logoColor=white" alt="Website" /></a>
   <a href="https://x.com/ScriptKittyOS"><img src="https://img.shields.io/badge/X-@ScriptKittyOS-111111?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
-  <a href="mailto:ayla@scriptkittyos.com"><img src="https://img.shields.io/badge/Contact-dev@scriptkittyos.com-181717?style=for-the-badge&logo=maildotru&logoColor=white" alt="Contact" /></a>
+  <a href="mailto:ayla@scriptkittyos.com"><img src="https://img.shields.io/badge/Contact-ayla@scriptkittyos.com-181717?style=for-the-badge&logo=maildotru&logoColor=white" alt="Contact" /></a>
 </p>
 
 ---
@@ -23,6 +23,17 @@ We build it in Elixir on the BEAM. Almost everything running agents today was de
 ---
 
 ## What lives here
+
+**Requisition**: an authority of record for what AI agents and other automated actors are allowed to do. An approval is bound to one exact action, checked again when the action runs, and kept as a signed record that anyone can verify offline.
+
+- **[Requisition-Offline-Verifier](https://github.com/ScriptKittyOS/Requisition-Offline-Verifier)**: offline verifiers for Requisition's signed records (Ed25519, ML-DSA-87, ECDSA P-384). Python with nothing to install, and an Elixir package on Hex. Apache-2.0.
+- **[requisition-aws](https://github.com/ScriptKittyOS/requisition-aws)**: AWS demo adapters for Requisition's evaluation environment: a Strands Agents hook, an AgentCore Gateway interceptor and an MCP target. Apache-2.0.
+- **[requisition-ts](https://github.com/ScriptKittyOS/requisition-ts)**: TypeScript SDK and MCP proxy for Requisition's evaluation API. Apache-2.0.
+- **[Requisition-Benchmark](https://github.com/ScriptKittyOS/Requisition-Benchmark)**: public measurements of Requisition.
+
+**[beam_mcp](https://github.com/ScriptKittyOS/beam_mcp)** and **[beam_mcp_signer](https://github.com/ScriptKittyOS/beam_mcp_signer)**: an MCP server core for the BEAM, with signers and a verifier for its canonical bytes.
+
+**[Trinity](https://github.com/ScriptKittyOS/Trinity)**: a personal AI agent for your own machine.
 
 **[HolyTrinity-Benchmark](https://github.com/ScriptKittyOS/HolyTrinity-Benchmark)** — adversarial security benchmark for agent authorization
 
